@@ -1,0 +1,28 @@
+{
+  "name": "@portraitdeck/mcp-server",
+  "version": "1.1.0",
+  "description": "Official Model Context Protocol (MCP) server and stdio bridge for PortraitDeck custom illustrated 310gsm playing cards.",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "portraitdeck-mcp": "./index.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://portraitdeck.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shufflethis/portraitdeck-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "e-commerce",
+    "playing-cards",
+    "personalized-gifts",
+    "portraitdeck"
+  ],
+  "author": "FINAL MASTER LLC <hello@portraitdeck.com>",
+  "license": "MIT"
+}
