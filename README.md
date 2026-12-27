@@ -1,5 +1,7 @@
 # PortraitDeck MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-shufflethis-portraitdeck-mcp-27b1a374/badge.svg)](https://www.tensorblock.co/mcp/servers/github-shufflethis-portraitdeck-mcp-27b1a374)
+
 Official Model Context Protocol (MCP) server for [PortraitDeck](https://portraitdeck.com), a custom illustrated playing card studio that turns 4 phone photos of family, friends, pets, or teams into playable 54-card 310gsm German black-core linen poker decks shipped across the US and Canada.
 
 Connect directly to the live **Streamable HTTP** endpoint with zero authentication, or run the included zero-dependency Node.js stdio bridge (`index.mjs`) for stdio-only MCP clients.
